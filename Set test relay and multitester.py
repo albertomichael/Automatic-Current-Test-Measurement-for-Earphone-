@@ -105,7 +105,7 @@ def read_serial():
                 pass
         time.sleep(0.1)
 
-# -------- Relay Section --------
+# To turn on the power, it should send command for both relay channel.
 def relay_on():
     relay1_on()
     relay2_on()
@@ -117,7 +117,7 @@ def relay_off():
         
         
         
-        
+# Send command to the relay       
 def relay1_on():
     if relay_ser and relay_ser.is_open:
         cmd_on1 = bytes([0xA0, 0x01, 0x01, 0xA2, 0xFF])  # CH1 ON
